@@ -1,5 +1,5 @@
 Amberity Documentation
 - [Installation](Installation)
-- [Configuration](Configuration.md)
-- [Image building](Building.md)
-- [Using containers](Actions.md)
+- [Configuration](Configurationd)
+- [Image building](Building)
+- [Using containers](Actions)
